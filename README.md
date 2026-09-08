@@ -33,7 +33,7 @@ A freelance project estimate should make the intended outcome, deliverables, exc
 
 Start with the work rather than a number that feels competitive. List the deliverables and exclusions, break the work into discovery, production, review, revision, and client-communication blocks, and estimate the realistic hours for each. Multiply that total by the sustainable hourly rate you use internally, then add only expenses or rush and uncertainty adjustments that are actually present.
 
-`project quote = (delivery hours + admin and revision hours) Ã— internal rate + real expenses + justified adjustment`
+`project quote = (delivery hours + admin and revision hours) × internal rate + real expenses + justified adjustment`
 
 Many freelancers use an hourly rate calculator before this step: derive a sustainable internal rate from the income target, business costs, realistic billable hours, and an operating buffer, then apply that rate to the project estimate. Keep the rate as a planning input rather than presenting an arbitrary market number.
 
